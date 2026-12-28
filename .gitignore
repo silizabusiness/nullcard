@@ -1,0 +1,14 @@
+node_modules/
+out/
+cache/
+bin/
+circuits/artifacts/*.ptau
+circuits/artifacts/*.zkey
+circuits/artifacts/*.sym
+circuits/artifacts/*.r1cs
+circuits/artifacts/*_js/
+.env
+broadcast/
+.env.*
+*.log
+.DS_Store

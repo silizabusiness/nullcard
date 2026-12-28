@@ -1,0 +1,28 @@
+{
+  "credential_entry": {
+    "depth": 16,
+    "nonLinearConstraints": 4602,
+    "linearConstraints": 0,
+    "totalConstraints": 4602,
+    "wires": 4622,
+    "publicInputs": 3,
+    "publicOutputs": 2,
+    "privateInputs": 33,
+    "totalPublicSignals": 5,
+    "phase1Ceremony": "PSE Perpetual Powers of Tau #80 (ppot_0080_14.ptau, 2^14 = 16,384 constraints)",
+    "phase2Ceremony": "Development single-contributor Phase 2 (for testnet/hackathon prototype)"
+  },
+  "stealth_claim": {
+    "depth": 16,
+    "nonLinearConstraints": 4447,
+    "linearConstraints": 0,
+    "totalConstraints": 4447,
+    "wires": 4470,
+    "publicInputs": 6,
+    "publicOutputs": 1,
+    "privateInputs": 33,
+    "totalPublicSignals": 7,
+    "phase1Ceremony": "PSE Perpetual Powers of Tau #80 (ppot_0080_14.ptau, 2^14 = 16,384 constraints)",
+    "phase2Ceremony": "Development single-contributor Phase 2 (for testnet/hackathon prototype)"
+  }
+}

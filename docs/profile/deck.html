@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><title>Nullcard — Pitch Deck</title>
+<style>
+@font-face{font-family:SG;src:url('file:///usr/share/fonts/truetype/sand-box/google/Space%20Grotesk/SpaceGrotesk-VariableFont_wght.ttf');font-weight:300 700}
+@font-face{font-family:IN;src:url('file:///usr/share/fonts/truetype/sand-box/google/Inter/Inter-VariableFont_opsz,wght.ttf');font-weight:100 900}
+@font-face{font-family:GM;src:url('file:///usr/share/fonts/truetype/sand-box/google/Geist%20Mono/GeistMono-VariableFont_wght.ttf');font-weight:100 900}
+:root{--bg:#07090D;--cel:#6FFFD2;--txt:#EAF0F6;--mut:#93A1B3;--line:rgba(150,170,190,.16);--panel:rgba(17,21,29,.82);--red:#FF7A8A;--amber:#F2C46B}
+*{box-sizing:border-box;margin:0;padding:0}
+@page{size:1920px 1080px;margin:0}
+html,body{background:var(--bg)}
+.slide{position:relative;width:1920px;height:1080px;overflow:hidden;page-break-after:always;background:
+ radial-gradient(1100px 700px at -5% -10%, rgba(111,255,210,.10), transparent 60%),
+ radial-gradient(900px 700px at 105% 110%, rgba(120,150,190,.10), transparent 60%),
+ linear-gradient(180deg,#090C11 0%,#07090D 100%);color:var(--txt);font-family:IN,sans-serif}
+.slide:before{content:"";position:absolute;inset:0;background-image:linear-gradient(rgba(255,255,255,.022) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.022) 1px,transparent 1px);background-size:64px 64px}
+.hd{position:absolute;left:110px;right:110px;top:62px;display:flex;align-items:center;gap:20px}
+.hd img{width:58px;height:58px;border-radius:13px;border:1px solid rgba(111,255,210,.35);box-shadow:0 0 26px rgba(111,255,210,.18)}
+.hd .bn{font-family:SG;font-weight:700;font-size:28px;letter-spacing:.14em}
+.hd .pg{margin-left:auto;font-family:GM;font-size:21px;color:var(--mut)}
+.kick{position:absolute;left:112px;top:176px;font-family:GM;font-size:23px;letter-spacing:.16em;color:var(--cel);text-transform:uppercase}
+h2.t{position:absolute;left:108px;top:212px;font-family:SG;font-weight:700;font-size:66px;letter-spacing:-.015em;line-height:1.05}
+.ft{position:absolute;left:110px;right:110px;bottom:48px;display:flex;justify-content:space-between;font-size:21px;color:var(--mut)}
+.card{background:linear-gradient(160deg,rgba(26,31,41,.88),rgba(13,16,22,.9));border:1px solid var(--line);border-radius:26px;box-shadow:inset 0 1px 0 rgba(255,255,255,.05),0 24px 60px rgba(0,0,0,.45)}
+.mono{font-family:GM}
+.cel{color:var(--cel)}
+.mut{color:var(--mut)}
+</style></head><body>
+
+<!-- 1 COVER -->
+<section class="slide">
+  <div style="position:absolute;left:120px;top:250px;width:560px;height:600px;border-radius:48px;border:1px solid var(--line);background:radial-gradient(420px 420px at 50% 50%, rgba(111,255,210,.10), rgba(8,10,14,.9) 70%);display:flex;align-items:center;justify-content:center;box-shadow:0 40px 90px rgba(0,0,0,.6)">
+    <img src="../assets/logo-3d.png" style="width:520px;height:520px;object-fit:contain;border-radius:36px">
+  </div>
+  <div style="position:absolute;left:770px;top:262px;font-family:GM;font-size:25px;letter-spacing:.18em;color:var(--cel)">BNB PRIVACY HACKATHON · TRACK FLAP</div>
+  <div style="position:absolute;left:764px;top:312px;font-family:SG;font-weight:700;font-size:150px;letter-spacing:-.03em;line-height:1">Nullcard</div>
+  <div style="position:absolute;left:770px;top:500px;font-family:SG;font-weight:500;font-size:50px;line-height:1.18;color:#D6DEE8;width:1040px">Anonymous-credential fair launch<br>with private vesting &amp; tax-yield stealth vaults</div>
+  <div style="position:absolute;left:770px;top:700px;font-size:29px;line-height:1.45;color:var(--mut);width:1000px">Real Circom + Poseidon Groth16 proofs, verified on-chain, driving a real <span class="mono" style="color:#D6DEE8">launchTaxTokenV2</span> on Flap Pool Launch Portal v1.3.0.</div>
+  <div style="position:absolute;left:770px;top:790px;display:flex;gap:16px">
+    <span class="mono" style="padding:12px 22px;border-radius:999px;border:1px solid rgba(111,255,210,.4);color:var(--cel);font-size:21px">Groth16 · BN254</span>
+    <span class="mono" style="padding:12px 22px;border-radius:999px;border:1px solid var(--line);font-size:21px;color:#D6DEE8">lf-v1 + pl-v1</span>
+    <span class="mono" style="padding:12px 22px;border-radius:999px;border:1px solid var(--line);font-size:21px;color:#D6DEE8">BSC Testnet · Chain 97</span>
+  </div>
+  <div style="position:absolute;left:770px;top:890px;font-size:25px;color:var(--cel)" class="mono">github.com/silizabusiness/nullcard &nbsp;·&nbsp; silizabusiness.github.io/nullcard</div>
+</section>
+
+<!-- 2 PROBLEM -->
+<section class="slide">
+  <div class="hd"><img src="../assets/logo.png"><span class="bn">NULLCARD</span><span class="pg">02 / 08</span></div>
+  <div class="kick">The problem</div>
+  <h2 class="t">Sealed bids hide the price.<br>They don't hide the participant.</h2>
+  <div style="position:absolute;left:110px;top:420px;width:1700px;display:grid;grid-template-columns:repeat(3,1fr);gap:30px">
+    <div class="card" style="padding:38px 38px 40px;height:400px">
+      <div class="mono cel" style="font-size:22px;letter-spacing:.12em">01 · ENTRY</div>
+      <div style="font-family:SG;font-weight:600;font-size:38px;margin:18px 0 18px">Who joined is public</div>
+      <div style="font-size:27px;line-height:1.5;color:#C3CDD9">Commit-reveal and FHE auctions conceal bid amounts, but every participant still signs from a wallet that is permanently linked to the launch, the allocation and later payouts.</div>
+    </div>
+    <div class="card" style="padding:38px 38px 40px;height:400px">
+      <div class="mono cel" style="font-size:22px;letter-spacing:.12em">02 · VESTING</div>
+      <div style="font-family:SG;font-weight:600;font-size:38px;margin:18px 0 18px">Unlocks expose holders</div>
+      <div style="font-size:27px;line-height:1.5;color:#C3CDD9">After launch, vesting claims go to the same address that entered. An observer can reconstruct each backer's position, timing and exit behaviour across the whole schedule.</div>
+    </div>
+    <div class="card" style="padding:38px 38px 40px;height:400px">
+      <div class="mono cel" style="font-size:22px;letter-spacing:.12em">03 · TAX YIELD</div>
+      <div style="font-family:SG;font-weight:600;font-size:38px;margin:18px 0 18px">Rewards re-link identities</div>
+      <div style="font-size:27px;line-height:1.5;color:#C3CDD9">Trading-tax distributions paid to known wallets undo any privacy gained at entry. Privacy has to survive the full lifecycle, not just the sale.</div>
+    </div>
+  </div>
+  <div class="ft"><span>BNB Privacy Hackathon · Track Flap — Privacy-Powered Token Launches</span><span>Nullcard</span></div>
+</section>
+
+<!-- 3 SOLUTION -->
+<section class="slide">
+  <div class="hd"><img src="../assets/logo.png"><span class="bn">NULLCARD</span><span class="pg">03 / 08</span></div>
+  <div class="kick">How it works</div>
+  <h2 class="t">One credential. Three private stages.</h2>
+  <div style="position:absolute;left:110px;top:350px;width:1700px;display:grid;grid-template-columns:repeat(3,1fr);gap:30px">
+    <div class="card" style="padding:34px 36px;height:500px;border-top:3px solid var(--cel)">
+      <div class="mono" style="font-size:21px;color:var(--cel)">STAGE 1 · credential_entry.circom</div>
+      <div style="font-family:SG;font-weight:600;font-size:38px;margin:14px 0 18px">Anonymous Gate</div>
+      <ul style="list-style:none;font-size:25px;line-height:1.45;color:#C3CDD9">
+        <li style="margin-bottom:14px">▸ Proves membership in a depth-16 Poseidon Merkle tree of approved community credentials.</li>
+        <li style="margin-bottom:14px">▸ <span class="mono" style="font-size:22px;color:#EAF0F6">entryNullifier = Poseidon(secret, launchId)</span> enforces 1 credential = 1 uniform 500 USD ticket.</li>
+        <li>▸ Records an unlinkable <span class="mono" style="font-size:22px;color:#EAF0F6">allocationCommitment</span> for later claims.</li>
+      </ul>
+    </div>
+    <div class="card" style="padding:34px 36px;height:500px;border-top:3px solid #B9C4D1">
+      <div class="mono" style="font-size:21px;color:#C9D3DF">STAGE 2 · Flap Portal v1.3.0</div>
+      <div style="font-family:SG;font-weight:600;font-size:38px;margin:14px 0 18px">Native Flap Launch</div>
+      <ul style="list-style:none;font-size:25px;line-height:1.45;color:#C3CDD9">
+        <li style="margin-bottom:14px">▸ Locks a vanity <span class="mono" style="color:#EAF0F6">…7777</span> salt, then calls <span class="mono" style="font-size:22px;color:#EAF0F6">launchTaxTokenV2</span> directly.</li>
+        <li style="margin-bottom:14px">▸ 50% supply + 1,500 USD seed the PancakeSwap V2 pool; LP burned by the Portal.</li>
+        <li>▸ 50% supply routes via <span class="mono" style="font-size:22px;color:#EAF0F6">Distribution.EXPLICIT</span> to the vesting vault; 80% of trading tax to the tax-yield vault.</li>
+      </ul>
+    </div>
+    <div class="card" style="padding:34px 36px;height:500px;border-top:3px solid var(--cel)">
+      <div class="mono" style="font-size:21px;color:var(--cel)">STAGE 3 · stealth_claim.circom</div>
+      <div style="font-family:SG;font-weight:600;font-size:38px;margin:14px 0 18px">Stealth Claims</div>
+      <ul style="list-style:none;font-size:25px;line-height:1.45;color:#C3CDD9">
+        <li style="margin-bottom:14px">▸ Domain-separated nullifiers: <span class="mono" style="font-size:22px;color:#EAF0F6">vaultDomain 0</span> = vesting tranches, <span class="mono" style="font-size:22px;color:#EAF0F6">1</span> = tax-yield epochs.</li>
+        <li style="margin-bottom:14px">▸ <span class="mono" style="font-size:22px;color:#EAF0F6">stealthRecipient</span> is bound inside the R1CS circuit: relayers and front-runners cannot redirect payouts.</li>
+        <li>▸ Each tranche and epoch can be claimed to a fresh, unlinked address.</li>
+      </ul>
+    </div>
+  </div>
+  <div class="ft"><span>BNB Privacy Hackathon · Track Flap — Privacy-Powered Token Launches</span><span>Nullcard</span></div>
+</section>
+
+<!-- 4 CIRCUITS -->
+<section class="slide">
+  <div class="hd"><img src="../assets/logo.png"><span class="bn">NULLCARD</span><span class="pg">04 / 08</span></div>
+  <div class="kick">Zero-knowledge core</div>
+  <h2 class="t">Two Groth16 circuits, measured.</h2>
+  <div class="card" style="position:absolute;left:110px;top:350px;width:1080px;height:600px;padding:30px 40px">
+    <table style="width:100%;border-collapse:collapse;font-size:26px">
+      <tr style="color:var(--mut);font-family:GM;font-size:20px;letter-spacing:.08em"><td style="padding:16px 0;border-bottom:1px solid var(--line)">METRIC</td><td style="text-align:right;border-bottom:1px solid var(--line)">credential_entry</td><td style="text-align:right;border-bottom:1px solid var(--line)">stealth_claim</td></tr>
+      <tr><td style="padding:19px 0;border-bottom:1px solid var(--line)">Non-linear R1CS constraints <span class="mut">(Circom 2.2.2)</span></td><td class="mono cel" style="text-align:right;font-size:30px;font-weight:600">4,602</td><td class="mono cel" style="text-align:right;font-size:30px;font-weight:600">4,447</td></tr>
+      <tr><td style="padding:19px 0;border-bottom:1px solid var(--line)">Wires</td><td class="mono" style="text-align:right">4,622</td><td class="mono" style="text-align:right">4,470</td></tr>
+      <tr><td style="padding:19px 0;border-bottom:1px solid var(--line)">Public signals</td><td class="mono" style="text-align:right">5</td><td class="mono" style="text-align:right">7</td></tr>
+      <tr><td style="padding:19px 0;border-bottom:1px solid var(--line)">Merkle depth · hash</td><td class="mono" style="text-align:right;white-space:nowrap;padding-left:48px">16 · Poseidon</td><td class="mono" style="text-align:right;white-space:nowrap;padding-left:48px">16 · Poseidon</td></tr>
+      <tr><td style="padding:19px 0;border-bottom:1px solid var(--line)">On-chain verifyProof() gas</td><td class="mono" style="text-align:right">215,512</td><td class="mono" style="text-align:right">228,806</td></tr>
+      <tr><td style="padding:19px 0">Phase 1 ceremony</td><td class="mono" style="text-align:right;font-size:22px">PSE PPoT #80</td><td class="mono" style="text-align:right;font-size:22px">PSE PPoT #80</td></tr>
+    </table>
+  </div>
+  <div style="position:absolute;left:1220px;top:350px;width:590px;height:600px;display:flex;flex-direction:column;gap:24px">
+    <div class="card" style="padding:30px 34px;flex:1">
+      <div class="mono cel" style="font-size:20px;letter-spacing:.1em">REAL PROOFS, NOT MOCKS</div>
+      <div style="font-size:25px;line-height:1.45;color:#C3CDD9;margin-top:12px">snarkjs Groth16 proofs generated from compiled circuits; verifiers exported to Solidity and exercised inside the fork suite.</div>
+    </div>
+    <div class="card" style="padding:30px 34px;flex:1">
+      <div class="mono cel" style="font-size:20px;letter-spacing:.1em">NEGATIVE CONTROLS</div>
+      <div style="font-size:25px;line-height:1.5;color:#C3CDD9;margin-top:12px"><span class="mono" style="color:var(--red)">NullifierAlreadyUsed</span> on replay · <span class="mono" style="color:var(--red)">InvalidProof</span> on tampered proof or swapped stealth recipient · <span class="mono" style="color:var(--red)">CliffNotReached</span> before day 7.</div>
+    </div>
+  </div>
+  <div class="ft"><span>BNB Privacy Hackathon · Track Flap — Privacy-Powered Token Launches</span><span>Nullcard</span></div>
+</section>
+
+<!-- 5 FLAP PROOF -->
+<section class="slide">
+  <div class="hd"><img src="../assets/logo.png"><span class="bn">NULLCARD</span><span class="pg">05 / 08</span></div>
+  <div class="kick">Flap integration · live BSC Testnet fork</div>
+  <h2 class="t">A real Portal launch, end to end.</h2>
+  <div style="position:absolute;left:110px;top:345px;width:1700px;display:grid;grid-template-columns:repeat(4,1fr);gap:24px">
+    <div class="card" style="padding:26px 30px"><div class="mono mut" style="font-size:19px;letter-spacing:.1em">FORK SUITE</div><div class="mono cel" style="font-size:50px;font-weight:600;margin-top:8px">4 / 4 PASS</div></div>
+    <div class="card" style="padding:26px 30px"><div class="mono mut" style="font-size:19px;letter-spacing:.1em">FLAP PORTAL</div><div class="mono" style="font-size:50px;font-weight:600;margin-top:8px">v1.3.0</div></div>
+    <div class="card" style="padding:26px 30px"><div class="mono mut" style="font-size:19px;letter-spacing:.1em">VANITY TOKEN</div><div class="mono cel" style="font-size:50px;font-weight:600;margin-top:8px">…7777</div></div>
+    <div class="card" style="padding:26px 30px"><div class="mono mut" style="font-size:19px;letter-spacing:.1em">TRADING TAX ROUTED</div><div class="mono cel" style="font-size:50px;font-weight:600;margin-top:8px">37.17 USD</div></div>
+  </div>
+  <div class="card" style="position:absolute;left:110px;top:540px;width:1030px;height:420px;padding:28px 36px">
+    <table style="width:100%;border-collapse:collapse;font-size:22px">
+      <tr style="color:var(--mut);font-family:GM;font-size:18px;letter-spacing:.08em"><td style="padding:8px 0 12px;border-bottom:1px solid var(--line)">COMPONENT</td><td style="border-bottom:1px solid var(--line)">ADDRESS</td></tr>
+      <tr><td style="padding:13px 0;border-bottom:1px solid var(--line)">Flap Pool Launch Portal (v1.3.0)</td><td class="mono" style="font-size:19px">0x000042108465206185A077Edc3F3fd2b49060000</td></tr>
+      <tr><td style="padding:13px 0;border-bottom:1px solid var(--line)">Fork-created Flap token (…7777)</td><td class="mono cel" style="font-size:19px">0x578831EcB148DE8F8B73539AB39361b7eB437777</td></tr>
+      <tr><td style="padding:13px 0;border-bottom:1px solid var(--line)">Fork-created PancakeSwap V2 pool</td><td class="mono" style="font-size:19px">0x3E64233E766EAef753b537e00991f037E3daD193</td></tr>
+      <tr><td style="padding:13px 0;border-bottom:1px solid var(--line)">NullcardVestingVault (IStrategy)</td><td class="mono" style="font-size:19px">0x1036B4BcC8b7C7d4Ce28A2c0833dCBF4e6ff2A02</td></tr>
+      <tr><td style="padding:13px 0">NullcardTaxYieldVault (pl-v1)</td><td class="mono" style="font-size:19px">0x677B1cBC525858531a22Cc4d184DF8EeEaDE494e</td></tr>
+    </table>
+  </div>
+  <div class="card" style="position:absolute;left:1170px;top:540px;width:640px;height:420px;padding:30px 36px">
+    <div class="mono cel" style="font-size:20px;letter-spacing:.1em">WHAT THE FORK PROVES</div>
+    <ul style="list-style:none;font-size:24px;line-height:1.45;color:#C3CDD9;margin-top:16px">
+      <li style="margin-bottom:12px">▸ 3 anonymous entries × 500 USD meet Flap's pool floor.</li>
+      <li style="margin-bottom:12px">▸ Real V2 trades accrue 37.173735 USD of tax in the vault.</li>
+      <li style="margin-bottom:12px">▸ 12.391245 USD paid to fresh stealth address <span class="mono">0x2222…c001</span>.</li>
+      <li>▸ Full launch call: 6,109,606 gas.</li>
+    </ul>
+  </div>
+  <div class="ft"><span>Verified against the live Portal bytecode on BSC Testnet (chain 97) via forge test fork</span><span>Nullcard</span></div>
+</section>
+
+<!-- 6 COMPETITION -->
+<section class="slide">
+  <div class="hd"><img src="../assets/logo.png"><span class="bn">NULLCARD</span><span class="pg">06 / 08</span></div>
+  <div class="kick">Competitive landscape · 14 public Track Flap submissions</div>
+  <h2 class="t">Most rivals seal the bid. Nullcard unlinks the backer.</h2>
+  <div class="card" style="position:absolute;left:110px;top:350px;width:1700px;padding:18px 36px 22px">
+    <table style="width:100%;border-collapse:collapse;font-size:24px">
+      <tr style="color:var(--mut);font-family:GM;font-size:18px;letter-spacing:.08em"><td style="padding:14px 0;border-bottom:1px solid var(--line)">PROJECT</td><td style="border-bottom:1px solid var(--line)">PRIVACY MECHANISM</td><td style="border-bottom:1px solid var(--line)">DECLARED STATUS</td><td style="border-bottom:1px solid var(--line);text-align:center">POST-LAUNCH<br>PRIVATE CLAIMS</td></tr>
+      <tr><td style="padding:15px 0;border-bottom:1px solid var(--line)">SignalX · SealedLaunch · SealedFlap</td><td>Commit-reveal sealed bids</td><td class="mut">SealedLaunch: token launch failed, mock only</td><td style="text-align:center;color:var(--mut)">—</td></tr>
+      <tr><td style="padding:15px 0;border-bottom:1px solid var(--line)">Jitro · CipherRaise · Pentaseal</td><td>Zama FHE encrypted bids / amounts</td><td class="mut">Pentaseal: real …7777 launch</td><td style="text-align:center;color:var(--mut)">—</td></tr>
+      <tr><td style="padding:15px 0;border-bottom:1px solid var(--line)">Count the Backers</td><td>Semaphore member count</td><td class="mut">Local fork only; no public token</td><td style="text-align:center;color:var(--mut)">—</td></tr>
+      <tr><td style="padding:15px 0;border-bottom:1px solid var(--line)">SealedFlap (Onchain Notes)</td><td>Commit-reveal + stealth tax claims</td><td class="mut">Launch state machine simulated locally</td><td style="text-align:center;color:var(--amber)">Partial</td></tr>
+      <tr><td style="padding:15px 0;border-bottom:1px solid var(--line)">CloakFlap</td><td>Blinded commit + blinded tax recipient</td><td class="mut">Own MockFlapDirectPortal</td><td style="text-align:center;color:var(--amber)">Partial</td></tr>
+      <tr style="background:rgba(111,255,210,.07)"><td style="padding:17px 10px;font-weight:700;color:var(--cel)">Nullcard</td><td style="color:#EAF0F6">Groth16 anonymous credentials + nullifier vesting &amp; tax yield</td><td style="color:#EAF0F6">Real Portal v1.3.0 fork launch, 4/4 tests</td><td style="text-align:center;color:var(--cel);font-weight:700">Vesting + tax</td></tr>
+    </table>
+  </div>
+  <div style="position:absolute;left:110px;top:905px;width:1700px;font-size:22px;color:var(--mut)">Based on each project's public HackQuest description as of 28 Dec 2026. Eight of the 14 submissions centre on sealed bids or encrypted amounts.</div>
+  <div class="ft"><span>BNB Privacy Hackathon · Track Flap — Privacy-Powered Token Launches</span><span>Nullcard</span></div>
+</section>
+
+<!-- 7 THREAT MODEL -->
+<section class="slide">
+  <div class="hd"><img src="../assets/logo.png"><span class="bn">NULLCARD</span><span class="pg">07 / 08</span></div>
+  <div class="kick">Honest threat model</div>
+  <h2 class="t">What is hidden, and what is not.</h2>
+  <div class="card" style="position:absolute;left:110px;top:345px;width:1700px;padding:16px 36px 20px">
+    <table style="width:100%;border-collapse:collapse;font-size:23px;line-height:1.4">
+      <tr style="color:var(--mut);font-family:GM;font-size:18px;letter-spacing:.08em"><td style="padding:14px 0;border-bottom:1px solid var(--line);width:250px">DIMENSION</td><td style="border-bottom:1px solid var(--line);width:680px;color:var(--cel)">PROTECTED</td><td style="border-bottom:1px solid var(--line)">PUBLIC / RESIDUAL ASSUMPTION</td></tr>
+      <tr><td style="padding:16px 14px 16px 0;border-bottom:1px solid var(--line);font-weight:600">Identity &amp; unlinkability</td><td style="padding-right:30px;border-bottom:1px solid var(--line);color:#D6DEE8">Credential secret, Merkle leaf index, and the link between entry wallet, vesting stealth recipient and tax-yield stealth recipient.</td><td style="border-bottom:1px solid var(--line);color:var(--mut)">Uniform ticket (500 USD), participant count, nullifiers, stealth addresses and timestamps are public.</td></tr>
+      <tr><td style="padding:16px 14px 16px 0;border-bottom:1px solid var(--line);font-weight:600">Sybil resistance</td><td style="padding-right:30px;border-bottom:1px solid var(--line);color:#D6DEE8">1 credential = 1 entry per launch, via deterministic Poseidon(secret, launchId) nullifiers.</td><td style="border-bottom:1px solid var(--line);color:var(--mut)">Assumes the credential issuer does not grant several credentials to one person.</td></tr>
+      <tr><td style="padding:16px 14px 16px 0;border-bottom:1px solid var(--line);font-weight:600">Trusted setup</td><td style="padding-right:30px;border-bottom:1px solid var(--line);color:#D6DEE8">Phase 1: public 80-participant PSE Perpetual Powers of Tau (ppot_0080_14).</td><td style="border-bottom:1px solid var(--line);color:var(--mut)">Phase 2 is a single-contributor development setup; mainnet needs a multi-party ceremony.</td></tr>
+      <tr><td style="padding:16px 14px 16px 0;border-bottom:1px solid var(--line);font-weight:600">Allocation root &amp; relayer</td><td style="padding-right:30px;border-bottom:1px solid var(--line);color:#D6DEE8">Stealth recipient bound in R1CS; relayers or front-runners cannot redirect payouts.</td><td style="border-bottom:1px solid var(--line);color:var(--mut)">v1 creator submits allocationRoot, auditable against on-chain commitments; v2 can use on-chain LeanIMT.</td></tr>
+      <tr><td style="padding:16px 14px 16px 0;font-weight:600">Deployment status</td><td style="padding-right:30px;color:#D6DEE8">lf-v1 + pl-v1 compliance verified against live Portal v1.3.0 bytecode on a BSC Testnet fork.</td><td style="color:var(--mut)">Public testnet broadcast pending gas funding; mainnet requires Flap to whitelist both factories.</td></tr>
+    </table>
+  </div>
+  <div class="ft"><span>BNB Privacy Hackathon · Track Flap — Privacy-Powered Token Launches</span><span>Nullcard</span></div>
+</section>
+
+<!-- 8 CLOSE -->
+<section class="slide">
+  <div class="hd"><img src="../assets/logo.png"><span class="bn">NULLCARD</span><span class="pg">08 / 08</span></div>
+  <div class="kick">Try it</div>
+  <h2 class="t">Verify every claim yourself.</h2>
+  <div style="position:absolute;left:110px;top:350px;width:1080px;display:grid;grid-template-columns:1fr 1fr;gap:24px">
+    <div class="card" style="padding:30px 34px;height:250px"><div class="mono cel" style="font-size:20px;letter-spacing:.1em">LIVE WORKBENCH</div><div class="mono" style="font-size:25px;margin-top:14px;color:#EAF0F6">silizabusiness.github.io/<br>nullcard</div><div style="font-size:22px;color:var(--mut);margin-top:12px">Five interactive views, from credential desk to threat model.</div></div>
+    <div class="card" style="padding:30px 34px;height:250px"><div class="mono cel" style="font-size:20px;letter-spacing:.1em">SOURCE CODE</div><div class="mono" style="font-size:25px;margin-top:14px;color:#EAF0F6">github.com/<br>silizabusiness/nullcard</div><div style="font-size:22px;color:var(--mut);margin-top:12px">Circuits, contracts, fork tests, deploy script. MIT.</div></div>
+    <div class="card" style="padding:30px 34px;height:250px"><div class="mono cel" style="font-size:20px;letter-spacing:.1em">REPRODUCE</div><div class="mono" style="font-size:23px;margin-top:14px;line-height:1.5;color:#EAF0F6">npm run circuits:build<br>forge test --match-contract<br>NullcardBSCTestForkTest -vv</div></div>
+    <div class="card" style="padding:30px 34px;height:250px"><div class="mono cel" style="font-size:20px;letter-spacing:.1em">WHY IT MATTERS</div><div style="font-size:23px;margin-top:14px;line-height:1.45;color:#C3CDD9">Fair launches for communities that want equal tickets without publishing who backed, who vested, or who earned the tax.</div></div>
+  </div>
+  <div style="position:absolute;left:1250px;top:330px;width:560px;height:600px;display:flex;align-items:center;justify-content:center">
+    <img src="../assets/logo-3d.png" style="width:560px;height:560px;object-fit:contain">
+  </div>
+  <div class="ft"><span>Nullcard · MIT License · Real Circom 2.x + Poseidon Groth16 + Flap Pool Launch v1.3.0</span><span>Track Flap</span></div>
+</section>
+</body></html>
