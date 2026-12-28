@@ -591,3 +591,77 @@ tr:last-child td {
     padding: 15px;
   }
 }
+
+
+td a, .mono-box a {
+  color: var(--celadon);
+  text-decoration: none;
+  border-bottom: 1px solid rgba(111, 255, 210, 0.35);
+  word-break: break-all;
+}
+td a:hover, .mono-box a:hover {
+  border-bottom-color: var(--celadon);
+}
+
+#evidence-txs-body td:last-child,
+#evidence-txs-body th:last-child {
+  white-space: nowrap;
+  word-break: normal;
+}
+a.tx-link {
+  white-space: nowrap;
+  word-break: normal;
+}
+
+@media (max-width: 640px) {
+  #evidence-gas-body td:last-child {
+    min-width: 10.5rem;
+    word-break: normal;
+    overflow-wrap: break-word;
+  }
+  #evidence-txs-body td:nth-child(2) {
+    white-space: nowrap;
+  }
+}
+
+@media (max-width: 640px) {
+  .card:has(#evidence-gas-body) table,
+  .card:has(#evidence-gas-body) thead,
+  .card:has(#evidence-gas-body) tbody,
+  #evidence-gas-body,
+  #evidence-gas-body tr,
+  #evidence-gas-body td {
+    display: block;
+    width: 100%;
+  }
+  .card:has(#evidence-gas-body) thead {
+    display: none;
+  }
+  #evidence-gas-body td:last-child {
+    min-width: 0;
+    padding-top: 0;
+    color: var(--celadon);
+    word-break: normal;
+    overflow-wrap: break-word;
+  }
+  .card:has(#evidence-txs-body) th:last-child,
+  #evidence-txs-body td:last-child {
+    display: none;
+  }
+}
+
+@media (max-width: 640px) {
+  .threat-table,
+  .threat-table thead,
+  .threat-table tbody,
+  .threat-table tr,
+  .threat-table td,
+  .threat-table th {
+    display: block;
+    width: 100%;
+  }
+  .threat-table thead { display: none; }
+  .threat-table td { border-bottom: none; padding-bottom: 4px; }
+  .threat-table tr { border-bottom: 1px solid var(--border); padding: 6px 0; }
+  .threat-table td:last-child { padding-bottom: 12px; color: var(--muted); }
+}

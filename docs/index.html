@@ -39,9 +39,9 @@
         <div class="kpi-note">Domain 0 &amp; 1 · 228,806 gas</div>
       </div>
       <div class="kpi">
-        <div class="kpi-label">BSC Testnet Fork Suite</div>
-        <div class="kpi-value">4 / 4 PASS</div>
-        <div class="kpi-note">Real Portal launchTaxTokenV2</div>
+        <div class="kpi-label">Live BSC Testnet</div>
+        <div class="kpi-value">21 / 21 TX</div>
+        <div class="kpi-note">Receipts status 0x1 · token …7777</div>
       </div>
       <div class="kpi">
         <div class="kpi-label">Real Trading Tax Routed</div>
@@ -216,7 +216,7 @@
         </div>
 
         <div class="btn-row">
-          <button class="btn btn-primary" id="btn-exec-launch">Execute launchTaxTokenV2 (Fork-Verified Flow)</button>
+          <button class="btn btn-primary" id="btn-exec-launch">Show Live launchTaxTokenV2 Receipt</button>
           <button class="btn" id="btn-goto-vaults">Proceed to Vesting &amp; Tax-Yield Vaults →</button>
         </div>
 
@@ -282,10 +282,10 @@
         <div class="card">
           <div class="card-head">
             <div>
-              <h2 class="card-title">Verified BSC Testnet Infrastructure &amp; Fork Receipts</h2>
-              <p class="card-desc">All addresses verified live on BNB Smart Chain Testnet (Chain ID 97) via <code>forge test --fork-url https://bsc-testnet.publicnode.com</code>.</p>
+              <h2 class="card-title">Live BSC Testnet Deployment &amp; Verified Addresses</h2>
+              <p class="card-desc">Broadcast on live BNB Smart Chain Testnet (Chain ID 97). Every address and transaction below links to BscScan Testnet.</p>
             </div>
-            <span class="badge badge-ok">4 / 4 FORK TESTS PASS</span>
+            <span class="badge badge-ok">LIVE · 21 / 21 RECEIPTS 0x1</span>
           </div>
           <div class="table-wrap">
             <table>
@@ -314,13 +314,29 @@
       <div class="card mt-16">
         <div class="card-head">
           <div>
+            <h2 class="card-title">Live BSC Testnet Transactions</h2>
+            <p class="card-desc">End-to-end rehearsal broadcast at 0.1 gwei. Each hash opens the confirmed transaction on BscScan Testnet.</p>
+          </div>
+          <span class="badge badge-ok">CHAIN ID 97</span>
+        </div>
+        <div class="table-wrap">
+          <table>
+            <thead><tr><th>Step</th><th>BscScan Testnet Transaction</th><th>Gas Used</th></tr></thead>
+            <tbody id="evidence-txs-body"></tbody>
+          </table>
+        </div>
+      </div>
+
+      <div class="card mt-16">
+        <div class="card-head">
+          <div>
             <h2 class="card-title">Honest Security &amp; Privacy Boundary Table</h2>
             <p class="card-desc">Clear, non-exaggerated disclosure of what Nullcard hides, what stays public, and what production deployment requires.</p>
           </div>
           <span class="badge badge-wait">PROTOTYPE DISCLOSURE</span>
         </div>
         <div class="table-wrap">
-          <table>
+          <table class="threat-table">
             <thead>
               <tr><th>Dimension</th><th>What Is Protected</th><th>What Remains Public / Residual Assumptions</th></tr>
             </thead>

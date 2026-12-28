@@ -194,16 +194,17 @@ function renderLaunch() {
     box.innerHTML =
       "<strong>Prepared Call:</strong> IPortal(" + evidence.addresses.portal + ").launchTaxTokenV2(...)<br>" +
       "<strong>allocationRoot:</strong> " + fixtures.allocationRoot + "<br>" +
-      "Click <em>Execute launchTaxTokenV2</em> to inspect the live BSC Testnet fork receipt.";
+      "Click <em>Show Live launchTaxTokenV2 Receipt</em> to inspect the live BSC Testnet deployment.";
   } else {
     badge.textContent = "LAUNCHED ON FLAP (...7777)";
     badge.className = "badge badge-ok";
     box.innerHTML =
-      "<div><strong>Status:</strong> SUCCESS — Flap Portal v1.3.0 (6,109,606 gas)</div>" +
-      "<div><strong>Vanity Token (...7777):</strong> " + evidence.addresses.forkToken7777 + "</div>" +
-      "<div><strong>PancakeSwap V2 Pool:</strong> " + evidence.addresses.forkV2Pool + " (1,500 USD + 500,000 NULLC, LP burned)</div>" +
-      "<div><strong>NullcardVestingVault (IStrategy):</strong> " + evidence.addresses.forkVestingVault + " (500,000 NULLC locked)</div>" +
-      "<div><strong>NullcardTaxYieldVault (pl-v1):</strong> " + evidence.addresses.forkTaxYieldVault + " (80% VAULT tax slot)</div>";
+      "<div><strong>Status:</strong> SUCCESS — live BSC Testnet, Flap Portal v1.3.0 (5,945,314 gas)</div>" +
+      "<div><strong>Vanity Token (...7777):</strong> " + addrLink(evidence.addresses.liveToken7777) + "</div>" +
+      "<div><strong>PancakeSwap V2 Pool:</strong> " + addrLink(evidence.addresses.liveV2Pool) + " (1,500 USD + 500,000 NULLC, LP burned)</div>" +
+      "<div><strong>NullcardVestingVault (IStrategy):</strong> " + addrLink(evidence.addresses.liveVestingVault) + " (500,000 NULLC locked)</div>" +
+      "<div><strong>NullcardTaxYieldVault (pl-v1):</strong> " + addrLink(evidence.addresses.liveTaxYieldVault) + " (80% VAULT tax slot)</div>" +
+      "<div><strong>Launch tx:</strong> " + txLink("0xa7b6088505288f82c855c7283e8c9205b177987fb0e38f2f03f1a1d90a1327c3") + "</div>";
   }
 }
 
@@ -244,7 +245,7 @@ function renderVaults() {
 
   const yieldBox = document.getElementById("yield-state-box");
   yieldBox.innerHTML =
-    "<div><strong>Vault (pl-v1):</strong> " + evidence.addresses.forkTaxYieldVault + "</div>" +
+    "<div><strong>Vault (pl-v1):</strong> " + addrLink(evidence.addresses.liveTaxYieldVault) + "</div>" +
     "<div><strong>Accrued Real Trading Tax:</strong> " + (state.tradeDispatched ? evidence.forkMetrics.realTaxAccruedUsd : "0.000000 USD") + "</div>" +
     "<div><strong>Epoch 0 Sealed:</strong> " + (state.epochSnapshotted ? "YES (snapshotEpoch: 98,090 gas)" : "NO") + "</div>" +
     "<div><strong>Stealth Recipient (#C001):</strong> " + fixtures.yieldClaims[0].stealthRecipient +
@@ -340,6 +341,13 @@ document.getElementById("btn-replay-yield").addEventListener("click", () => {
   appendLog("yield-log", "REVERT NullifierAlreadyUsed() — Replay of domain-1 epoch-0 yield nullifier blocked on-chain.", "err");
 });
 
+function addrLink(addr) {
+  return '<a href="https://testnet.bscscan.com/address/' + addr + '" target="_blank" rel="noopener">' + addr + '</a>';
+}
+function txLink(hash) {
+  return '<a class="tx-link" href="https://testnet.bscscan.com/tx/' + hash + '" target="_blank" rel="noopener" title="' + hash + '">' + hash.slice(0, 10) + "…" + hash.slice(-8) + '</a>';
+}
+
 // ── Tab 5: Evidence Tables ───────────────────────────────────────────────────
 function renderEvidence() {
   const addrRows = [
@@ -348,14 +356,30 @@ function renderEvidence() {
     ["Flap TaxToken Implementation", evidence.addresses.tokenImpl],
     ["BSC Testnet Quote USD (public mint)", evidence.addresses.testUsd],
     ["PancakeSwap V2 Router (Testnet)", evidence.addresses.v2Router],
-    ["Fork-Verified Flap Token (...7777)", evidence.addresses.forkToken7777],
-    ["Fork-Verified V2 Liquidity Pool", evidence.addresses.forkV2Pool],
-    ["Fork-Verified NullcardVestingVault", evidence.addresses.forkVestingVault],
-    ["Fork-Verified NullcardTaxYieldVault", evidence.addresses.forkTaxYieldVault]
+    ["EntryGroth16Verifier (live)", evidence.addresses.liveEntryVerifier],
+    ["ClaimGroth16Verifier (live)", evidence.addresses.liveClaimVerifier],
+    ["NullcardLauncherFactory lf-v1 (live)", evidence.addresses.liveLauncherFactory],
+    ["NullcardVaultFactory pl-v1 (live)", evidence.addresses.liveVaultFactory],
+    ["NullcardLauncher (live)", evidence.addresses.liveLauncher],
+    ["Live Flap Token (...7777)", evidence.addresses.liveToken7777],
+    ["Live V2 Liquidity Pool", evidence.addresses.liveV2Pool],
+    ["Live NullcardVestingVault", evidence.addresses.liveVestingVault],
+    ["Live NullcardTaxYieldVault", evidence.addresses.liveTaxYieldVault]
   ];
   document.getElementById("evidence-addrs-body").innerHTML = addrRows
-    .map(([k, v]) => "<tr><td>" + k + "</td><td class='mono'>" + v + "</td></tr>")
+    .map(([k, v]) => "<tr><td>" + k + "</td><td class='mono'>" + addrLink(v) + "</td></tr>")
     .join("");
+
+  fetch("./data/live-testnet.json")
+    .then((res) => res.json())
+    .then((live) => {
+      document.getElementById("evidence-txs-body").innerHTML = live.transactions
+        .map((tx) => "<tr><td>" + tx.label + "</td><td class='mono'>" + txLink(tx.hash) + "</td><td class='mono'>" + tx.gasUsed.toLocaleString() + "</td></tr>")
+        .join("");
+    })
+    .catch(() => {
+      document.getElementById("evidence-txs-body").innerHTML = "<tr><td colspan='3'>Live transaction list unavailable.</td></tr>";
+    });
 
   const g = evidence.forkMetrics.gas;
   const gasRows = [

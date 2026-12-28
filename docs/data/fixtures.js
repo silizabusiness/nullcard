@@ -1,4 +1,4 @@
-// Auto-generated from real snarkjs Groth16 proofs & BSC Testnet fork test results
+// Auto-generated from real snarkjs Groth16 proofs, BSC Testnet fork results, and the live BSC Testnet deployment
 export const NULLCARD_DATA = {
   "fixtures": {
     "depth": 16,
@@ -262,7 +262,24 @@ export const NULLCARD_DATA = {
       "forkToken7777": "0x578831EcB148DE8F8B73539AB39361b7eB437777",
       "forkV2Pool": "0x3E64233E766EAef753b537e00991f037E3daD193",
       "forkVestingVault": "0x1036B4BcC8b7C7d4Ce28A2c0833dCBF4e6ff2A02",
-      "forkTaxYieldVault": "0x677B1cBC525858531a22Cc4d184DF8EeEaDE494e"
+      "forkTaxYieldVault": "0x677B1cBC525858531a22Cc4d184DF8EeEaDE494e",
+      "liveEntryVerifier": "0xEfC0737ba9Cd367a9858909f2EB260eB7Dd10412",
+      "liveClaimVerifier": "0x079d4000aA51ba0728c127791955Fc07954d0303",
+      "liveLauncherFactory": "0x2f4E8934F98F54b886a6F0D8448Cc09f9b7dAE6A",
+      "liveVaultFactory": "0x0f95A81748C2499F8C4C515D371F700Fd1b1BE16",
+      "liveLauncher": "0xAEdbE6EB66c816734326c8bd2A6258B399ffbfaD",
+      "liveToken7777": "0x1f71A04453C0919152d2Fa47fa9f072bd5ed7777",
+      "liveV2Pool": "0x81aDEBc73372EB0D7452F61114c2D2D76bf4fb71",
+      "liveVestingVault": "0x55d39AB4A347c26e532E833E246ACAcA26f088DC",
+      "liveTaxYieldVault": "0xF98feA435A0655751e1ADC5359775D573945103C"
+    },
+    "live": {
+      "status": "deployed",
+      "explorer": "https://testnet.bscscan.com",
+      "deploymentFile": "./data/live-testnet.json",
+      "cliffDurationSeconds": 30,
+      "receiptsVerified": 21,
+      "gasPriceGwei": "0.1"
     },
     "forkMetrics": {
       "testsPassed": "4 / 4 passed (0 failed, 0 skipped) in 3.17s",

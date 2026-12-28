@@ -49,7 +49,60 @@ Approved Community Credentials (Depth-16 Poseidon Merkle Tree)
        ClaimGroth16Verifier.sol (228,806 gas) ──► Fresh Unlinked Stealth Addresses
 ```
 
-## Verified Metrics (Real Circom 2.2.2 + Live BSC Testnet Fork)
+## Live BSC Testnet Deployment (Chain ID 97)
+
+The full Nullcard lifecycle was broadcast to live BNB Smart Chain Testnet on 28 Dec 2026, using legacy transactions at **0.1 gwei**. All **21** receipts returned status `0x1`. Machine-readable record: [`deployments/bsc-testnet.json`](deployments/bsc-testnet.json).
+
+- **Deployer:** [`0x5B99Ad394FDCFbbB69692c8743fD3f16aa46A94D`](https://testnet.bscscan.com/address/0x5B99Ad394FDCFbbB69692c8743fD3f16aa46A94D)
+- **Live Flap token (...7777):** [`0x1f71A04453C0919152d2Fa47fa9f072bd5ed7777`](https://testnet.bscscan.com/address/0x1f71A04453C0919152d2Fa47fa9f072bd5ed7777) — `Nullcard Protocol` / `NULLC`
+- **Cliff used for the live stealth claim:** 30 seconds
+- **Vesting stealth payout:** `41,666.666667 NULLC` to [`0x111100000000000000000000000000000000A001`](https://testnet.bscscan.com/address/0x111100000000000000000000000000000000A001)
+- **Trading tax accrued in `NullcardTaxYieldVault`:** `37.173735 USD`
+- **Tax-yield stealth payout:** `12.391245 USD` to [`0x222200000000000000000000000000000000C001`](https://testnet.bscscan.com/address/0x222200000000000000000000000000000000C001)
+- **Cost:** `0.0020646633 tBNB` gas + `0.005 tBNB` Flap salt lock = `0.0070646633 tBNB`. Remaining deployer balance: `0.00293640695 tBNB`.
+
+### Live contract addresses
+
+| Contract | Address |
+|---|---|
+| EntryGroth16Verifier | [`0xEfC0737ba9Cd367a9858909f2EB260eB7Dd10412`](https://testnet.bscscan.com/address/0xEfC0737ba9Cd367a9858909f2EB260eB7Dd10412) |
+| ClaimGroth16Verifier | [`0x079d4000aA51ba0728c127791955Fc07954d0303`](https://testnet.bscscan.com/address/0x079d4000aA51ba0728c127791955Fc07954d0303) |
+| NullcardLauncherFactory (lf-v1) | [`0x2f4E8934F98F54b886a6F0D8448Cc09f9b7dAE6A`](https://testnet.bscscan.com/address/0x2f4E8934F98F54b886a6F0D8448Cc09f9b7dAE6A) |
+| NullcardVaultFactory (pl-v1) | [`0x0f95A81748C2499F8C4C515D371F700Fd1b1BE16`](https://testnet.bscscan.com/address/0x0f95A81748C2499F8C4C515D371F700Fd1b1BE16) |
+| NullcardLauncher | [`0xAEdbE6EB66c816734326c8bd2A6258B399ffbfaD`](https://testnet.bscscan.com/address/0xAEdbE6EB66c816734326c8bd2A6258B399ffbfaD) |
+| Flap token (...7777) | [`0x1f71A04453C0919152d2Fa47fa9f072bd5ed7777`](https://testnet.bscscan.com/address/0x1f71A04453C0919152d2Fa47fa9f072bd5ed7777) |
+| PancakeSwap V2 pool | [`0x81aDEBc73372EB0D7452F61114c2D2D76bf4fb71`](https://testnet.bscscan.com/address/0x81aDEBc73372EB0D7452F61114c2D2D76bf4fb71) |
+| NullcardVestingVault | [`0x55d39AB4A347c26e532E833E246ACAcA26f088DC`](https://testnet.bscscan.com/address/0x55d39AB4A347c26e532E833E246ACAcA26f088DC) |
+| NullcardTaxYieldVault | [`0xF98feA435A0655751e1ADC5359775D573945103C`](https://testnet.bscscan.com/address/0xF98feA435A0655751e1ADC5359775D573945103C) |
+| Flap TaxProcessor | [`0xB44F9e4365F5bC5F6e957324B15A82AFA32915B4`](https://testnet.bscscan.com/address/0xB44F9e4365F5bC5F6e957324B15A82AFA32915B4) |
+
+### Live transactions
+
+| Step | BscScan Testnet | Gas |
+|---|---|---:|
+| Deploy EntryGroth16Verifier | [`0xd0f364f93b7e900a513dc643629e0581a045e99181ab8da525416c9589a0ab51`](https://testnet.bscscan.com/tx/0xd0f364f93b7e900a513dc643629e0581a045e99181ab8da525416c9589a0ab51) | 425,900 |
+| Deploy ClaimGroth16Verifier | [`0xe34f9ad3049835082038cbf27b7b0519bbb862f460b03419d516b9a3aa4520dc`](https://testnet.bscscan.com/tx/0xe34f9ad3049835082038cbf27b7b0519bbb862f460b03419d516b9a3aa4520dc) | 466,102 |
+| Deploy NullcardLauncherFactory (lf-v1) | [`0x931f330db37b930ef57eb5bfb0e807bdc3257da3cb7a1329dc4a90786ffe2768`](https://testnet.bscscan.com/tx/0x931f330db37b930ef57eb5bfb0e807bdc3257da3cb7a1329dc4a90786ffe2768) | 5,591,404 |
+| Deploy NullcardVaultFactory (pl-v1) | [`0xcee707a0afab273b9d4424151441de2321d3478cb8cd6559127f914b7c2e8f7d`](https://testnet.bscscan.com/tx/0xcee707a0afab273b9d4424151441de2321d3478cb8cd6559127f914b7c2e8f7d) | 4,360,652 |
+| Pair vault factory with launcher factory | [`0x9ef2095f0aa1fd932fb9cd3c415d600246a8bd2b10d54e1954382bd9cf1d32f4`](https://testnet.bscscan.com/tx/0x9ef2095f0aa1fd932fb9cd3c415d600246a8bd2b10d54e1954382bd9cf1d32f4) | 45,211 |
+| Portal.newLauncher + lock vanity ...7777 salt (0.005 tBNB) | [`0x1e0c8d6d610eea51fb030b3303a9cf7979041b9538751fb3610cf7525533fdb0`](https://testnet.bscscan.com/tx/0x1e0c8d6d610eea51fb030b3303a9cf7979041b9538751fb3610cf7525533fdb0) | 725,343 |
+| Mint 1,500 test USD | [`0xc83555e89a5f6143b819e8f9bf194f4e9ddb571a4333db119607edfa66b8ea56`](https://testnet.bscscan.com/tx/0xc83555e89a5f6143b819e8f9bf194f4e9ddb571a4333db119607edfa66b8ea56) | 51,202 |
+| Approve launcher to spend test USD | [`0xcc7d78617c6730a3d17a1f98ceab9ec35e1c9a0b72c72406f4b32087ba6df254`](https://testnet.bscscan.com/tx/0xcc7d78617c6730a3d17a1f98ceab9ec35e1c9a0b72c72406f4b32087ba6df254) | 46,247 |
+| Anonymous Groth16 entry #0 | [`0x7c1b784c40c70d6aa30ca348dce44263336927644190e2d0b226bd421b5f9d1b`](https://testnet.bscscan.com/tx/0x7c1b784c40c70d6aa30ca348dce44263336927644190e2d0b226bd421b5f9d1b) | 404,759 |
+| Anonymous Groth16 entry #1 | [`0x43b38f8592480fcdfcd3631d03c31422f339d2379ae9dad10a60367812ccf3de`](https://testnet.bscscan.com/tx/0x43b38f8592480fcdfcd3631d03c31422f339d2379ae9dad10a60367812ccf3de) | 353,471 |
+| Anonymous Groth16 entry #2 | [`0x55c1b237262e930bff03986ee812d242bf0381b0bcb19799383fea672b1e2ffc`](https://testnet.bscscan.com/tx/0x55c1b237262e930bff03986ee812d242bf0381b0bcb19799383fea672b1e2ffc) | 343,859 |
+| executeFlapLaunch → real launchTaxTokenV2 | [`0xa7b6088505288f82c855c7283e8c9205b177987fb0e38f2f03f1a1d90a1327c3`](https://testnet.bscscan.com/tx/0xa7b6088505288f82c855c7283e8c9205b177987fb0e38f2f03f1a1d90a1327c3) | 5,945,314 |
+| Private vesting claim to stealth 0x1111…A001 | [`0x28ade40dbd831410af035ee6444a25c5815e97896c7d00ce3a7c68304842a6f2`](https://testnet.bscscan.com/tx/0x28ade40dbd831410af035ee6444a25c5815e97896c7d00ce3a7c68304842a6f2) | 424,436 |
+| Mint test USD for trading | [`0xc2aef7db4638115d1a3a1573b07d8eef1bd9ce78c9d92787c6f7706649ee0b76`](https://testnet.bscscan.com/tx/0xc2aef7db4638115d1a3a1573b07d8eef1bd9ce78c9d92787c6f7706649ee0b76) | 51,214 |
+| Approve PancakeSwap V2 router | [`0xe52c980a9371a6e3925e508e645b76e71a3adf1372cd6fd7a31f9c14a9798c58`](https://testnet.bscscan.com/tx/0xe52c980a9371a6e3925e508e645b76e71a3adf1372cd6fd7a31f9c14a9798c58) | 46,259 |
+| Buy NULLC (trading tax) | [`0x0249b8ef0953f2bacf4967685d0809bbe7ec412c9e83e3e4203aa02fdc3e4849`](https://testnet.bscscan.com/tx/0x0249b8ef0953f2bacf4967685d0809bbe7ec412c9e83e3e4203aa02fdc3e4849) | 263,463 |
+| Approve NULLC for sell | [`0xe00608ea19ef8815014f0f0a6f6a67b7c6342e5c38cada9fafb2bdcd8e97960c`](https://testnet.bscscan.com/tx/0xe00608ea19ef8815014f0f0a6f6a67b7c6342e5c38cada9fafb2bdcd8e97960c) | 48,843 |
+| Sell NULLC (trading tax) | [`0x2a1f35046ded1c9be7f6dc371773eb80d7a7c8611549efd5c6930ee177bdea19`](https://testnet.bscscan.com/tx/0x2a1f35046ded1c9be7f6dc371773eb80d7a7c8611549efd5c6930ee177bdea19) | 419,770 |
+| TaxProcessor.dispatch → NullcardTaxYieldVault | [`0xee2fe45955b4d71d2e5ab1ca3853bd2e1b1cc8fc8a7cd58f56e4e8bd98697b05`](https://testnet.bscscan.com/tx/0xee2fe45955b4d71d2e5ab1ca3853bd2e1b1cc8fc8a7cd58f56e4e8bd98697b05) | 157,200 |
+| snapshotEpoch (seal epoch 0) | [`0x1490ff91888d5bbe8e31c7e15e9640f4b46b8af4f8a4b84a523a4f010d8393f1`](https://testnet.bscscan.com/tx/0x1490ff91888d5bbe8e31c7e15e9640f4b46b8af4f8a4b84a523a4f010d8393f1) | 128,854 |
+| Private tax-yield claim to stealth 0x2222…C001 | [`0x8e06c2360d48318cc53cb42d47fa138ed9902e0d50ec27294e4f174cbb5e9d8f`](https://testnet.bscscan.com/tx/0x8e06c2360d48318cc53cb42d47fa138ed9902e0d50ec27294e4f174cbb5e9d8f) | 347,130 |
+
+## Verified Metrics (Real Circom 2.2.2 + BSC Testnet Fork Suite)
 
 ### Circuit Metrics (`circom 2.2.2 --O2`, BN254 Poseidon, Depth 16)
 
@@ -98,7 +151,7 @@ npm run fixtures:generate
 # 2. Run live BSC Testnet fork test suite with gas report
 forge test --match-contract NullcardBSCTestForkTest --gas-report -vv
 
-# 3. Deploy to live BSC Testnet (requires >= 0.05 tBNB)
+# 3. Deploy to live BSC Testnet (the recorded live run used 0.1 gwei and about 0.0071 tBNB including the 0.005 tBNB salt lock)
 PRIVATE_KEY=0x... forge script script/DeployLiveTestnet.s.sol:DeployLiveTestnet \
   --rpc-url https://bsc-testnet.publicnode.com --broadcast
 ```

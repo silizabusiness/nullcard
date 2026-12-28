@@ -1,0 +1,265 @@
+{
+  "network": "BNB Smart Chain Testnet",
+  "chainId": 97,
+  "rpc": "https://bsc-testnet.publicnode.com",
+  "explorer": "https://testnet.bscscan.com",
+  "deployedAt": "2026-12-28",
+  "deployer": "0x5B99Ad394FDCFbbB69692c8743fD3f16aa46A94D",
+  "gasPriceWei": "100000000",
+  "gasPriceGwei": "0.1",
+  "legacyTransactions": true,
+  "startingBalanceTbnb": "0.01000107025",
+  "endingBalanceTbnb": "0.00293640695",
+  "saltLockFeeTbnb": "0.005",
+  "totalGasUsed": 20646633,
+  "gasFeesTbnb": "0.0020646633",
+  "totalSpentTbnb": "0.0070646633",
+  "allReceiptsStatus": "0x1",
+  "receiptCount": 21,
+  "portal": {
+    "address": "0x000042108465206185A077Edc3F3fd2b49060000",
+    "version": "v1.3.0"
+  },
+  "quoteToken": "0x190C989D5665a0e404B444b53CAE9AbCfb600157",
+  "vanitySalt": "0x70d090d34defbf397e038ebb401714f929253422c8e501a2c90d4a6eb8506fd0",
+  "predictedVanityToken": "0x1f71A04453C0919152d2Fa47fa9f072bd5ed7777",
+  "cliffDurationSeconds": 30,
+  "contracts": {
+    "entryGroth16Verifier": "0xEfC0737ba9Cd367a9858909f2EB260eB7Dd10412",
+    "claimGroth16Verifier": "0x079d4000aA51ba0728c127791955Fc07954d0303",
+    "nullcardLauncherFactory": "0x2f4E8934F98F54b886a6F0D8448Cc09f9b7dAE6A",
+    "nullcardVaultFactory": "0x0f95A81748C2499F8C4C515D371F700Fd1b1BE16",
+    "nullcardLauncher": "0xAEdbE6EB66c816734326c8bd2A6258B399ffbfaD",
+    "flapToken7777": "0x1f71A04453C0919152d2Fa47fa9f072bd5ed7777",
+    "pancakeV2Pool": "0x81aDEBc73372EB0D7452F61114c2D2D76bf4fb71",
+    "nullcardVestingVault": "0x55d39AB4A347c26e532E833E246ACAcA26f088DC",
+    "nullcardTaxYieldVault": "0xF98feA435A0655751e1ADC5359775D573945103C",
+    "taxProcessor": "0xB44F9e4365F5bC5F6e957324B15A82AFA32915B4"
+  },
+  "results": {
+    "tokenName": "Nullcard Protocol",
+    "tokenSymbol": "NULLC",
+    "tokenEndsWith7777": true,
+    "vestingVaultTokenBalance": "500000 NULLC",
+    "lpBurnedToDead": true,
+    "raisedUsd": "1500",
+    "anonymousEntries": 3,
+    "vestingStealthRecipient": "0x111100000000000000000000000000000000A001",
+    "vestingStealthPayoutNullc": "41666.666666666666666666",
+    "taxYieldAccruedUsd": "37.173735354404480852",
+    "yieldStealthRecipient": "0x222200000000000000000000000000000000C001",
+    "yieldStealthPayoutUsd": "12.391245118134826950"
+  },
+  "transactions": [
+    {
+      "step": "entryVerifierDeploy",
+      "label": "Deploy EntryGroth16Verifier",
+      "hash": "0xd0f364f93b7e900a513dc643629e0581a045e99181ab8da525416c9589a0ab51",
+      "status": "0x1",
+      "block": 151171741,
+      "gasUsed": 425900,
+      "gasPriceWei": 100000000,
+      "bscscan": "https://testnet.bscscan.com/tx/0xd0f364f93b7e900a513dc643629e0581a045e99181ab8da525416c9589a0ab51"
+    },
+    {
+      "step": "claimVerifierDeploy",
+      "label": "Deploy ClaimGroth16Verifier",
+      "hash": "0xe34f9ad3049835082038cbf27b7b0519bbb862f460b03419d516b9a3aa4520dc",
+      "status": "0x1",
+      "block": 151171744,
+      "gasUsed": 466102,
+      "gasPriceWei": 100000000,
+      "bscscan": "https://testnet.bscscan.com/tx/0xe34f9ad3049835082038cbf27b7b0519bbb862f460b03419d516b9a3aa4520dc"
+    },
+    {
+      "step": "launcherFactoryDeploy",
+      "label": "Deploy NullcardLauncherFactory (lf-v1)",
+      "hash": "0x931f330db37b930ef57eb5bfb0e807bdc3257da3cb7a1329dc4a90786ffe2768",
+      "status": "0x1",
+      "block": 151171748,
+      "gasUsed": 5591404,
+      "gasPriceWei": 100000000,
+      "bscscan": "https://testnet.bscscan.com/tx/0x931f330db37b930ef57eb5bfb0e807bdc3257da3cb7a1329dc4a90786ffe2768"
+    },
+    {
+      "step": "vaultFactoryDeploy",
+      "label": "Deploy NullcardVaultFactory (pl-v1)",
+      "hash": "0xcee707a0afab273b9d4424151441de2321d3478cb8cd6559127f914b7c2e8f7d",
+      "status": "0x1",
+      "block": 151171753,
+      "gasUsed": 4360652,
+      "gasPriceWei": 100000000,
+      "bscscan": "https://testnet.bscscan.com/tx/0xcee707a0afab273b9d4424151441de2321d3478cb8cd6559127f914b7c2e8f7d"
+    },
+    {
+      "step": "setPairedVaultFactory",
+      "label": "Pair vault factory with launcher factory",
+      "hash": "0x9ef2095f0aa1fd932fb9cd3c415d600246a8bd2b10d54e1954382bd9cf1d32f4",
+      "status": "0x1",
+      "block": 151171758,
+      "gasUsed": 45211,
+      "gasPriceWei": 100000000,
+      "bscscan": "https://testnet.bscscan.com/tx/0x9ef2095f0aa1fd932fb9cd3c415d600246a8bd2b10d54e1954382bd9cf1d32f4"
+    },
+    {
+      "step": "newLauncher",
+      "label": "Portal.newLauncher + lock vanity ...7777 salt (0.005 tBNB)",
+      "hash": "0x1e0c8d6d610eea51fb030b3303a9cf7979041b9538751fb3610cf7525533fdb0",
+      "status": "0x1",
+      "block": 151171802,
+      "gasUsed": 725343,
+      "gasPriceWei": 100000000,
+      "bscscan": "https://testnet.bscscan.com/tx/0x1e0c8d6d610eea51fb030b3303a9cf7979041b9538751fb3610cf7525533fdb0"
+    },
+    {
+      "step": "mintTestUsd",
+      "label": "Mint 1,500 test USD",
+      "hash": "0xc83555e89a5f6143b819e8f9bf194f4e9ddb571a4333db119607edfa66b8ea56",
+      "status": "0x1",
+      "block": 151171822,
+      "gasUsed": 51202,
+      "gasPriceWei": 100000000,
+      "bscscan": "https://testnet.bscscan.com/tx/0xc83555e89a5f6143b819e8f9bf194f4e9ddb571a4333db119607edfa66b8ea56"
+    },
+    {
+      "step": "approveLauncher",
+      "label": "Approve launcher to spend test USD",
+      "hash": "0xcc7d78617c6730a3d17a1f98ceab9ec35e1c9a0b72c72406f4b32087ba6df254",
+      "status": "0x1",
+      "block": 151171827,
+      "gasUsed": 46247,
+      "gasPriceWei": 100000000,
+      "bscscan": "https://testnet.bscscan.com/tx/0xcc7d78617c6730a3d17a1f98ceab9ec35e1c9a0b72c72406f4b32087ba6df254"
+    },
+    {
+      "step": "entry0",
+      "label": "Anonymous Groth16 entry #0",
+      "hash": "0x7c1b784c40c70d6aa30ca348dce44263336927644190e2d0b226bd421b5f9d1b",
+      "status": "0x1",
+      "block": 151171841,
+      "gasUsed": 404759,
+      "gasPriceWei": 100000000,
+      "bscscan": "https://testnet.bscscan.com/tx/0x7c1b784c40c70d6aa30ca348dce44263336927644190e2d0b226bd421b5f9d1b"
+    },
+    {
+      "step": "entry1",
+      "label": "Anonymous Groth16 entry #1",
+      "hash": "0x43b38f8592480fcdfcd3631d03c31422f339d2379ae9dad10a60367812ccf3de",
+      "status": "0x1",
+      "block": 151171846,
+      "gasUsed": 353471,
+      "gasPriceWei": 100000000,
+      "bscscan": "https://testnet.bscscan.com/tx/0x43b38f8592480fcdfcd3631d03c31422f339d2379ae9dad10a60367812ccf3de"
+    },
+    {
+      "step": "entry2",
+      "label": "Anonymous Groth16 entry #2",
+      "hash": "0x55c1b237262e930bff03986ee812d242bf0381b0bcb19799383fea672b1e2ffc",
+      "status": "0x1",
+      "block": 151171850,
+      "gasUsed": 343859,
+      "gasPriceWei": 100000000,
+      "bscscan": "https://testnet.bscscan.com/tx/0x55c1b237262e930bff03986ee812d242bf0381b0bcb19799383fea672b1e2ffc"
+    },
+    {
+      "step": "executeFlapLaunch",
+      "label": "executeFlapLaunch → real launchTaxTokenV2",
+      "hash": "0xa7b6088505288f82c855c7283e8c9205b177987fb0e38f2f03f1a1d90a1327c3",
+      "status": "0x1",
+      "block": 151171865,
+      "gasUsed": 5945314,
+      "gasPriceWei": 100000000,
+      "bscscan": "https://testnet.bscscan.com/tx/0xa7b6088505288f82c855c7283e8c9205b177987fb0e38f2f03f1a1d90a1327c3"
+    },
+    {
+      "step": "claimTrancheToStealth",
+      "label": "Private vesting claim to stealth 0x1111…A001",
+      "hash": "0x28ade40dbd831410af035ee6444a25c5815e97896c7d00ce3a7c68304842a6f2",
+      "status": "0x1",
+      "block": 151171964,
+      "gasUsed": 424436,
+      "gasPriceWei": 100000000,
+      "bscscan": "https://testnet.bscscan.com/tx/0x28ade40dbd831410af035ee6444a25c5815e97896c7d00ce3a7c68304842a6f2"
+    },
+    {
+      "step": "mintUsdForSwap",
+      "label": "Mint test USD for trading",
+      "hash": "0xc2aef7db4638115d1a3a1573b07d8eef1bd9ce78c9d92787c6f7706649ee0b76",
+      "status": "0x1",
+      "block": 151171981,
+      "gasUsed": 51214,
+      "gasPriceWei": 100000000,
+      "bscscan": "https://testnet.bscscan.com/tx/0xc2aef7db4638115d1a3a1573b07d8eef1bd9ce78c9d92787c6f7706649ee0b76"
+    },
+    {
+      "step": "approveRouter",
+      "label": "Approve PancakeSwap V2 router",
+      "hash": "0xe52c980a9371a6e3925e508e645b76e71a3adf1372cd6fd7a31f9c14a9798c58",
+      "status": "0x1",
+      "block": 151171986,
+      "gasUsed": 46259,
+      "gasPriceWei": 100000000,
+      "bscscan": "https://testnet.bscscan.com/tx/0xe52c980a9371a6e3925e508e645b76e71a3adf1372cd6fd7a31f9c14a9798c58"
+    },
+    {
+      "step": "swapBuy",
+      "label": "Buy NULLC (trading tax)",
+      "hash": "0x0249b8ef0953f2bacf4967685d0809bbe7ec412c9e83e3e4203aa02fdc3e4849",
+      "status": "0x1",
+      "block": 151171991,
+      "gasUsed": 263463,
+      "gasPriceWei": 100000000,
+      "bscscan": "https://testnet.bscscan.com/tx/0x0249b8ef0953f2bacf4967685d0809bbe7ec412c9e83e3e4203aa02fdc3e4849"
+    },
+    {
+      "step": "approveSell",
+      "label": "Approve NULLC for sell",
+      "hash": "0xe00608ea19ef8815014f0f0a6f6a67b7c6342e5c38cada9fafb2bdcd8e97960c",
+      "status": "0x1",
+      "block": 151172006,
+      "gasUsed": 48843,
+      "gasPriceWei": 100000000,
+      "bscscan": "https://testnet.bscscan.com/tx/0xe00608ea19ef8815014f0f0a6f6a67b7c6342e5c38cada9fafb2bdcd8e97960c"
+    },
+    {
+      "step": "swapSell",
+      "label": "Sell NULLC (trading tax)",
+      "hash": "0x2a1f35046ded1c9be7f6dc371773eb80d7a7c8611549efd5c6930ee177bdea19",
+      "status": "0x1",
+      "block": 151172011,
+      "gasUsed": 419770,
+      "gasPriceWei": 100000000,
+      "bscscan": "https://testnet.bscscan.com/tx/0x2a1f35046ded1c9be7f6dc371773eb80d7a7c8611549efd5c6930ee177bdea19"
+    },
+    {
+      "step": "dispatchTax",
+      "label": "TaxProcessor.dispatch → NullcardTaxYieldVault",
+      "hash": "0xee2fe45955b4d71d2e5ab1ca3853bd2e1b1cc8fc8a7cd58f56e4e8bd98697b05",
+      "status": "0x1",
+      "block": 151172016,
+      "gasUsed": 157200,
+      "gasPriceWei": 100000000,
+      "bscscan": "https://testnet.bscscan.com/tx/0xee2fe45955b4d71d2e5ab1ca3853bd2e1b1cc8fc8a7cd58f56e4e8bd98697b05"
+    },
+    {
+      "step": "snapshotEpoch",
+      "label": "snapshotEpoch (seal epoch 0)",
+      "hash": "0x1490ff91888d5bbe8e31c7e15e9640f4b46b8af4f8a4b84a523a4f010d8393f1",
+      "status": "0x1",
+      "block": 151172030,
+      "gasUsed": 128854,
+      "gasPriceWei": 100000000,
+      "bscscan": "https://testnet.bscscan.com/tx/0x1490ff91888d5bbe8e31c7e15e9640f4b46b8af4f8a4b84a523a4f010d8393f1"
+    },
+    {
+      "step": "claimYieldToStealth",
+      "label": "Private tax-yield claim to stealth 0x2222…C001",
+      "hash": "0x8e06c2360d48318cc53cb42d47fa138ed9902e0d50ec27294e4f174cbb5e9d8f",
+      "status": "0x1",
+      "block": 151172035,
+      "gasUsed": 347130,
+      "gasPriceWei": 100000000,
+      "bscscan": "https://testnet.bscscan.com/tx/0x8e06c2360d48318cc53cb42d47fa138ed9902e0d50ec27294e4f174cbb5e9d8f"
+    }
+  ]
+}
