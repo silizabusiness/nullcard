@@ -1,3 +1,31 @@
+<p align="center"><img src="media/readme-hero.jpg" alt="Nullcard live workbench: ZK anonymous-credential fair launch on Flap" width="100%"></p>
+
+<p align="center"><strong>Anonymous credential entry, private nullifier vesting and stealth tax-yield claims, with real Groth16 proofs verified on BSC Testnet.</strong></p>
+
+<p align="center">
+  <a href="https://silizabusiness.github.io/nullcard/"><img src="https://img.shields.io/badge/Live_demo-0ea5e9?style=for-the-badge" alt="Live demo"></a>
+  <img src="https://img.shields.io/badge/Video-334155?style=for-the-badge&logo=youtube&logoColor=white" alt="Demo video">
+  <a href="https://testnet.bscscan.com/address/0xEfC0737ba9Cd367a9858909f2EB260eB7Dd10412"><img src="https://img.shields.io/badge/Groth16_verifier-10b981?style=for-the-badge" alt="Groth16 verifier"></a>
+  <a href="https://testnet.bscscan.com/tx/0xa7b6088505288f82c855c7283e8c9205b177987fb0e38f2f03f1a1d90a1327c3"><img src="https://img.shields.io/badge/Flap_launch-f0b90b?style=for-the-badge" alt="Flap launch"></a>
+</p>
+
+**Demo video (YouTube):** `VIDEO_URL_PENDING`
+
+### Verify in 30 seconds
+
+| # | Check | Open | What you should see |
+|---|---|---|---|
+| 1 | Live workbench | [silizabusiness.github.io/nullcard](https://silizabusiness.github.io/nullcard/) | Credential desk, anonymous gate, Flap portal launch, vesting and tax-yield stealth claims, evidence and threat model |
+| 2 | EntryGroth16Verifier on BSC Testnet | [0xEfC0…0412](https://testnet.bscscan.com/address/0xEfC0737ba9Cd367a9858909f2EB260eB7Dd10412) | The deployed Groth16 verifier for anonymous credential entry |
+| 3 | Anonymous Groth16 entry #0 | [tx 0x7c1b…9d1b](https://testnet.bscscan.com/tx/0x7c1b784c40c70d6aa30ca348dce44263336927644190e2d0b226bd421b5f9d1b) | A successful (status 0x1) anonymous entry verified on-chain |
+| 4 | Real Flap launch (`launchTaxTokenV2`) | [tx 0xa7b6…7c3](https://testnet.bscscan.com/tx/0xa7b6088505288f82c855c7283e8c9205b177987fb0e38f2f03f1a1d90a1327c3) | The launch executed through Flap Pool Launch Portal, creating the …7777 token |
+| 5 | Private vesting claim to a stealth address | [tx 0x28ad…a6f2](https://testnet.bscscan.com/tx/0x28ade40dbd831410af035ee6444a25c5815e97896c7d00ce3a7c68304842a6f2) | 41,666.666667 NULLC paid to the fresh stealth address 0x1111…A001 |
+| 6 | Private tax-yield claim to a stealth address | [tx 0x8e06…9d8f](https://testnet.bscscan.com/tx/0x8e06c2360d48318cc53cb42d47fa138ed9902e0d50ec27294e4f174cbb5e9d8f) | 12.391245 USD of trading-tax yield paid to the fresh stealth address 0x2222…C001 |
+| 7 | Full deployment record | [deployments/bsc-testnet.json](https://github.com/silizabusiness/nullcard/blob/main/deployments/bsc-testnet.json) | All 21 live transactions with BscScan links |
+| 8 | Pitch deck (PDF) | [nullcard-pitch-deck.pdf](https://silizabusiness.github.io/nullcard/profile/nullcard-pitch-deck.pdf) | The submission deck |
+
+---
+
 # Nullcard — ZK Anonymous-Credential Fair Launch + Private Nullifier Vesting & Tax-Yield Stealth Vaults
 
 Built for **BNB Privacy Hackathon (HackQuest) — Track Flap (Privacy-Powered Token Launches)**.
