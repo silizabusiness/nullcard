@@ -4,12 +4,12 @@
 
 <p align="center">
   <a href="https://silizabusiness.github.io/nullcard/"><img src="https://img.shields.io/badge/Live_demo-0ea5e9?style=for-the-badge" alt="Live demo"></a>
-  <img src="https://img.shields.io/badge/Video-334155?style=for-the-badge&logo=youtube&logoColor=white" alt="Demo video">
+  <a href="https://github.com/silizabusiness/nullcard/releases/download/v1.0.0/nullcard-demo-v1.mp4"><img src="https://img.shields.io/badge/Video-Watch_demo_MP4-e11d48?style=for-the-badge" alt="Demo video"></a>
   <a href="https://testnet.bscscan.com/address/0xEfC0737ba9Cd367a9858909f2EB260eB7Dd10412"><img src="https://img.shields.io/badge/Groth16_verifier-10b981?style=for-the-badge" alt="Groth16 verifier"></a>
   <a href="https://testnet.bscscan.com/tx/0xa7b6088505288f82c855c7283e8c9205b177987fb0e38f2f03f1a1d90a1327c3"><img src="https://img.shields.io/badge/Flap_launch-f0b90b?style=for-the-badge" alt="Flap launch"></a>
 </p>
 
-**Demo video (YouTube):** `VIDEO_URL_PENDING`
+**Demo video:** [https://github.com/silizabusiness/nullcard/releases/download/v1.0.0/nullcard-demo-v1.mp4](https://github.com/silizabusiness/nullcard/releases/download/v1.0.0/nullcard-demo-v1.mp4)
 
 ### Verify in 30 seconds
 
